@@ -1,0 +1,154 @@
+*{
+  border:0;
+  margin:0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container1{
+  width: 100%;
+  height:auto;
+}
+.container2{
+  width:100%;
+  height:100vh;
+  background-image: url(./hero-img.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.header img{
+  width:150px;
+  margin-left:20px;
+}
+.container2 .sign-form{
+  width:35%;
+  height:120vh;
+  margin:auto;
+  border-radius: 3px;
+  background-color: rgba(0, 0, 0, 0.799);
+}
+.content{
+  width:70%;
+  margin:auto;
+}
+.heading #head1{
+  color:white;
+  padding-top:40px;
+}
+.details{
+  margin-top:30px;
+}
+.details placeholder{
+  color:white;
+}
+.details .form-data{
+  width:300px;
+  height:60px;
+  border:1px solid gray;
+  border-radius: 5px;
+  background-color: transparent;
+  padding-left: 20px;
+  color:white;
+  font-size: 16px;
+  font-weight: 500;
+}
+#btn1{
+  margin-top:30px;
+  width:300px;
+  height:40px;
+  background-color: red;
+  color:white;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+#btn2{
+  width:300px;
+  height:40px;
+  background-color: rgba(128, 128, 128, 0.562);
+  color:white;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 500;
+}
+.label{
+  color:white;
+  text-align: center;
+}
+.label a{
+  color:white;
+  text-decoration: none;
+}
+.label a:hover{
+  color:white;
+  text-decoration: underline;
+}
+#paraf1{
+  color:white;
+  margin-top:15px;
+}
+#paraf1 a{
+  color:white;
+  text-decoration: none;
+  font-weight: 500;
+}
+#paraf1 a:hover{
+  color:white;
+  text-decoration: underline;
+}
+#paraf2{
+  font-size: 14px;
+  color:white;
+  margin-top:15px;
+}
+#paraf2 a{
+  color:blue;
+  text-decoration: none;
+}
+#paraf2 a:hover{
+  color:blue;
+  text-decoration: underline;
+}
+.container3{
+  height:100vh;
+  width:100%;
+  background-color: black;
+}
+.container3 .blank{
+  width: 100%;
+  height: 300px;
+  /* border:1px solid gray */
+}
+.container3 .links{
+  margin-left:40px;
+}
+#lpara1{
+  color:white;
+}
+.link a{
+  color:white;
+}
+.l{
+  width:220px;
+  /* border:1px solid white; */
+}
+.link{
+  margin-top:20px;
+  width:1000px;
+  height: 100px;
+  display: flex;
+  flex-wrap:wrap;
+}
+.language{
+margin-top:30px;
+}
+.language select{
+  width:130px;
+  height:40px;
+  padding-left:20px;
+  background-color: transparent;
+  color:white;
+  border: 1px solid white;
+  border-radius: 5px;
+  font-size: 15px;
+}
